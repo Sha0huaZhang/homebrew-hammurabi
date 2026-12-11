@@ -19,13 +19,16 @@ class Hammurabi < Formula
   def install
     # 包内是 Hammurabi-macOS-<arch>/{bin/hamc,lib/ham.py}。
     # hamc 按 <exe>/../lib/ham.py 找 Python 库（.hl 脚本要用），
-    # 所以 bin/ 与 lib/ 必须保持这个相对位置——Homebrew 的
-    # bin 软链会被 hamc 的 resolvingSymlinksInPath 解析回真实路径，
-    # 因此软链装法也是对的（已实测）。
-    bin.install Dir["*/bin/hamc"].first => "hamc"
-    lib.install Dir["*/lib/ham.py"].first
-    prefix.install Dir["*/LICENSE"].first
-    prefix.install Dir["*/README.txt"].first
+    # 所以 bin/ 与 lib/ 必须保持这个相对位置——Homebrew 的 bin 软链
+    # 会被 hamc 的 resolvingSymlinksInPath 解析回真实路径，因此软链也对。
+    #
+    # 用 **/ 而不是 */：Homebrew 解包时会剥掉单一的顶层目录，
+    # 于是 buildpath 里其实是 bin/hamc 而不是 Hammurabi-macOS-arm64/bin/hamc。
+    # 两种都认，免得哪天 Homebrew 改回保留顶层目录就装不上。
+    bin.install Dir["**/bin/hamc"].first => "hamc"
+    lib.install Dir["**/lib/ham.py"].first
+    prefix.install Dir["**/LICENSE"].first
+    prefix.install Dir["**/README.txt"].first
   end
 
   test do
