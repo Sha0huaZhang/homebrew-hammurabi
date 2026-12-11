@@ -1,7 +1,7 @@
 # 由发布流程手写维护：dmg 由本地构建（macOS 版没进 CI），升版本时改 version 与 sha256。
 cask "hampreview" do
   version "0.2.0"
-  sha256 "2b5d44e1f781b0fd55afc0bcd1cfaa0642cec75e4a35e98ddb508931c7b8e454"
+  sha256 "fc43fb0a8f3ade301f3512754378f36eef5dcb547201e31e001a7bfbad0a5eeb"
 
   url "https://github.com/Sha0huaZhang/Hammurabi/releases/download/v#{version}/HamPreview-macOS-arm64.dmg"
   name "HamPreview"
