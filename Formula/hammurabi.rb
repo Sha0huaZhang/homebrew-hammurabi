@@ -2,17 +2,17 @@
 class Hammurabi < Formula
   desc "Typesetting-grade plain text: .ham documents and the hamc renderer"
   homepage "https://github.com/Sha0huaZhang/Hammurabi"
-  version "0.1.1"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Sha0huaZhang/Hammurabi/releases/download/v0.1.1/Hammurabi-macOS-arm64.tar.gz"
-      sha256 "4364241e37da3bac71c404d6775d8f89f7d573e9fb0dcad405440478109cd286"
+      url "https://github.com/Sha0huaZhang/Hammurabi/releases/download/v0.2.0/Hammurabi-macOS-arm64.tar.gz"
+      sha256 "5afe1bd4bc96e87c8bdd2257c3572d1455d48bf8bcb7892dad21eb6bdf93275f"
     end
     on_intel do
-      url "https://github.com/Sha0huaZhang/Hammurabi/releases/download/v0.1.1/Hammurabi-macOS-amd64.tar.gz"
-      sha256 "cfc258fbe58590f014aa6e57e00c7af5d7f80492f13f263e4da38f386af119b5"
+      url "https://github.com/Sha0huaZhang/Hammurabi/releases/download/v0.2.0/Hammurabi-macOS-amd64.tar.gz"
+      sha256 "d1589388a11b4fc78eb9d790eaac661fa27ec0deb8b1e4b20f232f919afc66a0"
     end
   end
 
